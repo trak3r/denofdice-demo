@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>Episodes · Campaign Wiki</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Source Sans 3:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;text=Den%20of%20Dice%20Fan%20Wiki%20Demo&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Den of Dice Fan Wiki Demo"/><meta property="og:title" content="Episodes · Campaign Wiki"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Episodes · Campaign Wiki"/><meta name="twitter:description" content="Episodes of Den of Dice."/><meta property="og:description" content="Episodes of Den of Dice."/><meta property="og:image:alt" content="Episodes of Den of Dice."/><meta property="og:image" content="https://denofdice.binlore.wiki/og/mqdefault-db9f421d.jpg"/><meta property="og:image:url" content="https://denofdice.binlore.wiki/og/mqdefault-db9f421d.jpg"/><meta name="twitter:image" content="https://denofdice.binlore.wiki/og/mqdefault-db9f421d.jpg"/><meta property="og:image:type" content="image/jpeg"/><link rel="canonical" href="https://denofdice.binlore.wiki/episodes/"/><meta property="twitter:domain" content="denofdice.binlore.wiki"/><meta property="og:url" content="https://denofdice.binlore.wiki/episodes/"/><meta property="twitter:url" content="https://denofdice.binlore.wiki/episodes/"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="Episodes of Den of Dice."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIm1lcm1haWQuaW5saW5lLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUdGO0VBQ0U7OztBQUtGO0VBQ0U7RUFDQTs7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFOztBQUlGO0VBQ0U7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmV4cGFuZC1idXR0b24ge1xuICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsb2F0OiByaWdodDtcbiAgcGFkZGluZzogMC40cmVtO1xuICBtYXJnaW46IDAuM3JlbTtcbiAgcmlnaHQ6IDA7IC8vIE5PVEU6IHJpZ2h0IHdpbGwgYmUgc2V0IGluIG1lcm1haWQuaW5saW5lLnRzXG4gIGNvbG9yOiB2YXIoLS1ncmF5KTtcbiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICBib3JkZXI6IDFweCBzb2xpZDtcbiAgYm9yZGVyLXJhZGl1czogNXB4O1xuICBvcGFjaXR5OiAwO1xuICB0cmFuc2l0aW9uOiAwLjJzO1xuXG4gICYgPiBzdmcge1xuICAgIGZpbGw6IHZhcigtLWxpZ2h0KTtcbiAgICBmaWx0ZXI6IGNvbnRyYXN0KDAuMyk7XG4gIH1cblxuICAmOmhvdmVyIHtcbiAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgYm9yZGVyLWNvbG9yOiB2YXIoLS1zZWNvbmRhcnkpO1xuICB9XG5cbiAgJjpmb2N1cyB7XG4gICAgb3V0bGluZTogMDtcbiAgfVxufVxuXG5wcmUge1xuICAmOmhvdmVyID4gLmV4cGFuZC1idXR0b24ge1xuICAgIG9wYWNpdHk6IDE7XG4gICAgdHJhbnNpdGlvbjogMC4ycztcbiAgfVxufVxuXG4jbWVybWFpZC1jb250YWluZXIge1xuICBwb3NpdGlvbjogZml4ZWQ7XG4gIGNvbnRhaW46IGxheW91dDtcbiAgei1pbmRleDogOTk5O1xuICBsZWZ0OiAwO1xuICB0b3A6IDA7XG4gIHdpZHRoOiAxMDB2dztcbiAgaGVpZ2h0OiAxMDB2aDtcbiAgb3ZlcmZsb3c6IGhpZGRlbjtcbiAgZGlzcGxheTogbm9uZTtcbiAgYmFja2Ryb3AtZmlsdGVyOiBibHVyKDRweCk7XG4gIGJhY2tncm91bmQ6IHJnYmEoMCwgMCwgMCwgMC41KTtcblxuICAmLmFjdGl2ZSB7XG4gICAgZGlzcGxheTogaW5saW5lLWJsb2NrO1xuICB9XG5cbiAgJiA+ICNtZXJtYWlkLXNwYWNlIHtcbiAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgICBib3JkZXItcmFkaXVzOiA1cHg7XG4gICAgcG9zaXRpb246IGZpeGVkO1xuICAgIHRvcDogNTAlO1xuICAgIGxlZnQ6IDUwJTtcbiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAtNTAlKTtcbiAgICBoZWlnaHQ6IDgwdmg7XG4gICAgd2lkdGg6IDgwdnc7XG4gICAgb3ZlcmZsb3c6IGhpZGRlbjtcblxuICAgICYgPiAubWVybWFpZC1jb250ZW50IHtcbiAgICAgIHBvc2l0aW9uOiByZWxhdGl2ZTtcbiAgICAgIHRyYW5zZm9ybS1vcmlnaW46IDAgMDtcbiAgICAgIHRyYW5zaXRpb246IHRyYW5zZm9ybSAwLjFzIGVhc2U7XG4gICAgICBvdmVyZmxvdzogdmlzaWJsZTtcbiAgICAgIG1pbi1oZWlnaHQ6IDIwMHB4O1xuICAgICAgbWluLXdpZHRoOiAyMDBweDtcblxuICAgICAgcHJlIHtcbiAgICAgICAgbWFyZ2luOiAwO1xuICAgICAgICBib3JkZXI6IG5vbmU7XG4gICAgICB9XG5cbiAgICAgIHN2ZyB7XG4gICAgICAgIG1heC13aWR0aDogbm9uZTtcbiAgICAgICAgaGVpZ2h0OiBhdXRvO1xuICAgICAgfVxuICAgIH1cblxuICAgICYgPiAubWVybWFpZC1jb250cm9scyB7XG4gICAgICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gICAgICBib3R0b206IDIwcHg7XG4gICAgICByaWdodDogMjBweDtcbiAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICBnYXA6IDhweDtcbiAgICAgIHBhZGRpbmc6IDhweDtcbiAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICBib3JkZXItcmFkaXVzOiA2cHg7XG4gICAgICBib3gtc2hhZG93OiAwIDJweCA0cHggcmdiYSgwLCAwLCAwLCAwLjEpO1xuICAgICAgei1pbmRleDogMjtcblxuICAgICAgLm1lcm1haWQtY29udHJvbC1idXR0b24ge1xuICAgICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgICBhbGlnbi1pdGVtczogY2VudGVyO1xuICAgICAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjtcbiAgICAgICAgd2lkdGg6IDMycHg7XG4gICAgICAgIGhlaWdodDogMzJweDtcbiAgICAgICAgcGFkZGluZzogMDtcbiAgICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgICBjb2xvcjogdmFyKC0tZGFyayk7XG4gICAgICAgIGJvcmRlci1yYWRpdXM6IDRweDtcbiAgICAgICAgY3Vyc29yOiBwb2ludGVyO1xuICAgICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICAgIGZvbnQtZmFtaWx5OiB2YXIoLS1ib2R5Rm9udCk7XG4gICAgICAgIHRyYW5zaXRpb246IGFsbCAwLjJzIGVhc2U7XG5cbiAgICAgICAgJjpob3ZlciB7XG4gICAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgfVxuXG4gICAgICAgICY6YWN0aXZlIHtcbiAgICAgICAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMXB4KTtcbiAgICAgICAgfVxuXG4gICAgICAgIC8vIFN0eWxlIHRoZSByZXNldCBidXR0b24gZGlmZmVyZW50bHlcbiAgICAgICAgJjpudGgtY2hpbGQoMikge1xuICAgICAgICAgIHdpZHRoOiBhdXRvO1xuICAgICAgICAgIHBhZGRpbmc6IDAgMTJweDtcbiAgICAgICAgICBmb250LXNpemU6IDE0cHg7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9XG4gIH1cbn1cbiJdfQ== */</style><script src="../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://denofdice.binlore.wiki/index.xml"/><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Episodes","description":"Episodes of Den of Dice.","url":"https://denofdice.binlore.wiki/episodes/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://denofdice.binlore.wiki/"},{"@type":"ListItem","position":2,"name":"Episodes","item":"https://denofdice.binlore.wiki/episodes"},{"@type":"ListItem","position":3,"name":"Episodes","item":"https://denofdice.binlore.wiki/episodes/index"}]}]}</script></head><body data-slug="episodes/index"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Den of Dice <span class="page-title-kind">Fan Wiki Demo</span></a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>{let rootSegment=__name(node=>{let slug=node.slug??\&quot;\&quot;;return!slug.includes(\&quot;/\&quot;)||slug===`${node.slugSegment}/index`?node.slugSegment:\&quot;\&quot;},\&quot;rootSegment\&quot;),segmentA=rootSegment(a),segmentB=rootSegment(b);if(segmentA&amp;&amp;segmentB){let ea=segmentA===\&quot;episodes\&quot;?0:1,eb=segmentB===\&quot;episodes\&quot;?0:1;return ea!==eb?ea-eb:a.isFolder!==b.isFolder?a.isFolder?-1:1:a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;})}if(!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder){let isEpisodeA=!!(a.slug&amp;&amp;a.slug.startsWith(\&quot;episodes/\&quot;)),isEpisodeB=!!(b.slug&amp;&amp;b.slug.startsWith(\&quot;episodes/\&quot;));if(isEpisodeA&amp;&amp;isEpisodeB){let episodeDate=__name(node=>{let date=\&quot;\&quot;;node.data&amp;&amp;node.data.date&amp;&amp;(date=typeof node.data.date==\&quot;string\&quot;?node.data.date:node.data.date.toISOString?.()??String(node.data.date));let match=node.slug?.match(/\\b\\d{4}-\\d{2}-\\d{2}\\b/)||node.displayName?.match(/\\b\\d{4}-\\d{2}-\\d{2}\\b/)||node.data?.filePath?.match(/\\b\\d{4}-\\d{2}-\\d{2}\\b/);return match?match[0]:date},\&quot;episodeDate\&quot;),dateA=episodeDate(a),dateB=episodeDate(b);if(dateA&amp;&amp;dateB&amp;&amp;dateA!==dateB)return dateB.localeCompare(dateA)}return a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;})}return!a.isFolder&amp;&amp;b.isFolder?1:-1}&quot;,&quot;filterFn&quot;:&quot;node=>!(/^page-\\d+$/.test(node.slugSegment)&amp;&amp;(node.slug??\&quot;\&quot;).startsWith(\&quot;episodes/\&quot;))&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-5" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-5"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Episodes</a></div></nav><p class="article-title">Episodes</p></div></div><div class="popover-hint"><article class><h1 id="episodes">Episodes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#episodes" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p>All the episodes in case you missed one.</p>
+<p class="episodes-stats"><span class="episodes-stats-rule" aria-hidden="true"></span><span><strong>39</strong> episodes</span><span class="episodes-stats-dot" aria-hidden="true">✦</span><span><strong>~94</strong> hours</span><span class="episodes-stats-rule" aria-hidden="true"></span></p>
+<div class="episodes-grid" id="episodes-grid">
+<div class="episode-card" data-status="ingested" data-title="e38: the sound of judgment / house of glass" data-date="2026-12-08"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-12-08" data-slug="episodes/2026-12-08"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/HpOEX1Nwtao/mqdefault.jpg" alt="E38: The Sound of Judgment" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">3h 35m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-12-08">Tue, Dec 8, 2026</time></div><h3 class="episode-card-title" id="e38-the-sound-of-judgment"><a href="../episodes/2026-12-08" class="internal internal alias" data-slug="episodes/2026-12-08">E38: The Sound of Judgment</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e38-the-sound-of-judgment" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party confronts the Shepherd, a terrifying Lannestian enforcer, in the Chamber of Resonance.</p><div class="episode-card-footer"><a href="../episodes/2026-12-08" class="episode-card-cta internal" data-slug="episodes/2026-12-08">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e37: the cost of remembering / house of glass" data-date="2026-11-24"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-11-24" data-slug="episodes/2026-11-24"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/zlGA6uY4WSE/mqdefault.jpg" alt="E37: The Cost of Remembering" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 45m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-11-24">Tue, Nov 24, 2026</time></div><h3 class="episode-card-title" id="e37-the-cost-of-remembering"><a href="../episodes/2026-11-24" class="internal internal alias" data-slug="episodes/2026-11-24">E37: The Cost of Remembering</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e37-the-cost-of-remembering" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">In the aftermath of the Archive siege, the party interrogates Alvin's corpse via Speak with Dead, uncovering the deep cosmology of their curse marks: they are wardens binding the…</p><div class="episode-card-footer"><a href="../episodes/2026-11-24" class="episode-card-cta internal" data-slug="episodes/2026-11-24">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e36: on blade's edge / house of glass" data-date="2026-11-10"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-11-10" data-slug="episodes/2026-11-10"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/6yqvQSHN9AU/mqdefault.jpg" alt="E36: On Blade's Edge" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 41m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-11-10">Tue, Nov 10, 2026</time></div><h3 class="episode-card-title" id="e36-on-blades-edge"><a href="../episodes/2026-11-10" class="internal internal alias" data-slug="episodes/2026-11-10">E36: On Blade's Edge</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e36-on-blades-edge" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">Separated from the party, Tessa awakens bound in a hidden Archive chamber alongside her old friend Alvin, using her intellect to pinpoint their location.</p><div class="episode-card-footer"><a href="../episodes/2026-11-10" class="episode-card-cta internal" data-slug="episodes/2026-11-10">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e35: no sanctuary / house of glass" data-date="2026-10-27"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-10-27" data-slug="episodes/2026-10-27"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/bvlifyac-1Y/mqdefault.jpg" alt="E35: No Sanctuary" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 41m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-10-27">Tue, Oct 27, 2026</time></div><h3 class="episode-card-title" id="e35-no-sanctuary"><a href="../episodes/2026-10-27" class="internal internal alias" data-slug="episodes/2026-10-27">E35: No Sanctuary</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e35-no-sanctuary" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party's rest at an abandoned orphanage is shattered when Alvin's silent agents kidnap Tessa from her bed.</p><div class="episode-card-footer"><a href="../episodes/2026-10-27" class="episode-card-cta internal" data-slug="episodes/2026-10-27">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e34: the weight we carry / house of glass" data-date="2026-10-13"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-10-13" data-slug="episodes/2026-10-13"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/HUxXDEbId90/mqdefault.jpg" alt="E34: The Weight We Carry" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 51m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-10-13">Tue, Oct 13, 2026</time></div><h3 class="episode-card-title" id="e34-the-weight-we-carry"><a href="../episodes/2026-10-13" class="internal internal alias" data-slug="episodes/2026-10-13">E34: The Weight We Carry</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e34-the-weight-we-carry" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">In the aftermath of the failed Night Warden resurrection, the party fractures and regroups: Ryan and Smole bury the Night Warden at the old Orknidge while sharing traumatic pasts…</p><div class="episode-card-footer"><a href="../episodes/2026-10-13" class="episode-card-cta internal" data-slug="episodes/2026-10-13">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e33: a house of lies / house of glass" data-date="2026-10-01"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-10-01" data-slug="episodes/2026-10-01"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/CBeTPKeSevQ/mqdefault.jpg" alt="E33: A House of Lies" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 46m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-10-01">Thu, Oct 1, 2026</time></div><h3 class="episode-card-title" id="e33-a-house-of-lies"><a href="../episodes/2026-10-01" class="internal internal alias" data-slug="episodes/2026-10-01">E33: A House of Lies</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e33-a-house-of-lies" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party converges on Blackthorn Manor to meet the Night Warden Kazar, only to find him dead after a brutal battle with cult-like intruders.</p><div class="episode-card-footer"><a href="../episodes/2026-10-01" class="episode-card-cta internal" data-slug="episodes/2026-10-01">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e32: the best laid plans / house of glass" data-date="2026-09-16"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-09-16" data-slug="episodes/2026-09-16"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/oNb4VYgerzk/mqdefault.jpg" alt="E32: The Best Laid Plans" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 8m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-09-16">Wed, Sep 16, 2026</time></div><h3 class="episode-card-title" id="e32-the-best-laid-plans"><a href="../episodes/2026-09-16" class="internal internal alias" data-slug="episodes/2026-09-16">E32: The Best Laid Plans</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e32-the-best-laid-plans" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">Rested after the spell weaver ambush, the party receives magical gifts from Doug and discovers Ryan, Dug, and Smole have missing memories.</p><div class="episode-card-footer"><a href="../episodes/2026-09-16" class="episode-card-cta internal" data-slug="episodes/2026-09-16">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e31: then comes the night / house of glass" data-date="2026-09-02"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-09-02" data-slug="episodes/2026-09-02"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/zbLJxYhDOOQ/mqdefault.jpg" alt="E31: Then Comes the Night" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 37m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-09-02">Wed, Sep 2, 2026</time></div><h3 class="episode-card-title" id="e31-then-comes-the-night"><a href="../episodes/2026-09-02" class="internal internal alias" data-slug="episodes/2026-09-02">E31: Then Comes the Night</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e31-then-comes-the-night" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The Night Warden (revealed as Thorn) arrives on the battlefield, binding the Bumpy Man with red spectral chains and decimating spell weavers with Chain Lightning.</p><div class="episode-card-footer"><a href="../episodes/2026-09-02" class="episode-card-cta internal" data-slug="episodes/2026-09-02">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e30: this city has eyes / house of glass" data-date="2026-08-18"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-08-18" data-slug="episodes/2026-08-18"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/zHAAruvO6fw/mqdefault.jpg" alt="E30: This City Has Eyes" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 18m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-08-18">Tue, Aug 18, 2026</time></div><h3 class="episode-card-title" id="e30-this-city-has-eyes"><a href="../episodes/2026-08-18" class="internal internal alias" data-slug="episodes/2026-08-18">E30: This City Has Eyes</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e30-this-city-has-eyes" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party interrogates captured librarian Alvin, learning he serves the Arcanoi (Unwritten) and has been erasing their memories of Durholland, the Archanoi, and Valin.</p><div class="episode-card-footer"><a href="../episodes/2026-08-18" class="episode-card-cta internal" data-slug="episodes/2026-08-18">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e29: remember me? / house of glass" data-date="2026-08-04"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-08-04" data-slug="episodes/2026-08-04"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/en7GAs3mQrs/mqdefault.jpg" alt="E29: Remember Me?" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 52m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-08-04">Tue, Aug 4, 2026</time></div><h3 class="episode-card-title" id="e29-remember-me"><a href="../episodes/2026-08-04" class="internal internal alias" data-slug="episodes/2026-08-04">E29: Remember Me?</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e29-remember-me" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party splits across Aeridin: Rico, Smole, and Dug are hunted down and executed by Alvin — a former ally in navy-maroon armor wielding a psychic black blade — aided by a…</p><div class="episode-card-footer"><a href="../episodes/2026-08-04" class="episode-card-cta internal" data-slug="episodes/2026-08-04">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e28: beneath a broken moon / house of glass" data-date="2026-07-23"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-07-23" data-slug="episodes/2026-07-23"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/fdQOhDXnm7A/mqdefault.jpg" alt="E28: Beneath a Broken Moon" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 51m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-07-23">Thu, Jul 23, 2026</time></div><h3 class="episode-card-title" id="e28-beneath-a-broken-moon"><a href="../episodes/2026-07-23" class="internal internal alias" data-slug="episodes/2026-07-23">E28: Beneath a Broken Moon</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e28-beneath-a-broken-moon" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">Following the Red Reserve heist, Tessa accepts a dinner invitation from dwarven artificer Brom Kelnir and uses his ancient cello-knight telescope to view the shattered moon, where…</p><div class="episode-card-footer"><a href="../episodes/2026-07-23" class="episode-card-cta internal" data-slug="episodes/2026-07-23">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e27: after the darkness / house of glass" data-date="2026-07-20"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-07-20" data-slug="episodes/2026-07-20"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/xGuKPbCl6UE/mqdefault.jpg" alt="E27: After the Darkness" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 11m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-07-20">Mon, Jul 20, 2026</time></div><h3 class="episode-card-title" id="e27-after-the-darkness"><a href="../episodes/2026-07-20" class="internal internal alias" data-slug="episodes/2026-07-20">E27: After the Darkness</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e27-after-the-darkness" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">Tessa's solo investigation of the Archive of the Eternal Quill uncovers a disintegrate-carved secret tunnel with a Deep Speech warning, an obsidian gateway matching the party's…</p><div class="episode-card-footer"><a href="../episodes/2026-07-20" class="episode-card-cta internal" data-slug="episodes/2026-07-20">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e26: a seat bought with silence / house of glass" data-date="2026-07-19"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-07-19" data-slug="episodes/2026-07-19"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/Hvlom59E--Q/mqdefault.jpg" alt="E26: A Seat Bought with Silence" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">4h 4m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-07-19">Sun, Jul 19, 2026</time></div><h3 class="episode-card-title" id="e26-a-seat-bought-with-silence"><a href="../episodes/2026-07-19" class="internal internal alias" data-slug="episodes/2026-07-19">E26: A Seat Bought with Silence</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e26-a-seat-bought-with-silence" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party splits to handle Smole's debt payment at the Red Reserve, where he wins big on roulette but Rico is caught using magic and beaten.</p><div class="episode-card-footer"><a href="../episodes/2026-07-19" class="episode-card-cta internal" data-slug="episodes/2026-07-19">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e25: black glass / house of glass" data-date="2026-07-18"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-07-18-P5sts7fGW48" data-slug="episodes/2026-07-18-P5sts7fGW48"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/P5sts7fGW48/mqdefault.jpg" alt="E25: Black Glass" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 39m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-07-18">Sat, Jul 18, 2026</time></div><h3 class="episode-card-title" id="e25-black-glass"><a href="../episodes/2026-07-18-P5sts7fGW48" class="internal internal alias" data-slug="episodes/2026-07-18-P5sts7fGW48">E25: Black Glass</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e25-black-glass" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party enters the black glass node's archive and experiences a psychic vision of the ancient Arcanoi capital where the Harmonicate Aeternum ritual unwrote a thousand dissenters.</p><div class="episode-card-footer"><a href="../episodes/2026-07-18-P5sts7fGW48" class="episode-card-cta internal" data-slug="episodes/2026-07-18-P5sts7fGW48">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e24: a monument to those who came before / house of glass" data-date="2026-07-18"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-07-18-P5sts7fGW48" data-slug="episodes/2026-07-18-P5sts7fGW48"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/mC_0XJ2IFZA/mqdefault.jpg" alt="E24: A Monument to Those Who Came Before" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 45m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-07-18">Sat, Jul 18, 2026</time></div><h3 class="episode-card-title" id="e24-a-monument-to-those-who-came-before"><a href="../episodes/2026-07-18-P5sts7fGW48" class="internal internal alias" data-slug="episodes/2026-07-18-P5sts7fGW48">E24: A Monument to Those Who Came Before</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e24-a-monument-to-those-who-came-before" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party enters the black glass node's archive and experiences a psychic vision of the ancient Arcanoi capital where the Harmonicate Aeternum ritual unwrote a thousand dissenters.</p><div class="episode-card-footer"><a href="../episodes/2026-07-18-P5sts7fGW48" class="episode-card-cta internal" data-slug="episodes/2026-07-18-P5sts7fGW48">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e23: born in the dark / house of glass" data-date="2026-07-18"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-07-18-tFvjCmhKiiA" data-slug="episodes/2026-07-18-tFvjCmhKiiA"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/tFvjCmhKiiA/mqdefault.jpg" alt="E23: Born in the Dark" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 55m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-07-18">Sat, Jul 18, 2026</time></div><h3 class="episode-card-title" id="e23-born-in-the-dark"><a href="../episodes/2026-07-18-tFvjCmhKiiA" class="internal internal alias" data-slug="episodes/2026-07-18-tFvjCmhKiiA">E23: Born in the Dark</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e23-born-in-the-dark" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party reunites after interrupting a soul-siphoning ritual beneath Hrodan, witnessing the birth of an Arcanaloth (Raco Smooth) imprinted on Reeko and Tessa's souls.</p><div class="episode-card-footer"><a href="../episodes/2026-07-18-tFvjCmhKiiA" class="episode-card-cta internal" data-slug="episodes/2026-07-18-tFvjCmhKiiA">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e22: the sanctuary / house of glass" data-date="2026-07-18"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-07-18" data-slug="episodes/2026-07-18"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/s3VRZBpaMwQ/mqdefault.jpg" alt="E22: The Sanctuary" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">3h 8m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-07-18">Sat, Jul 18, 2026</time></div><h3 class="episode-card-title" id="e22-the-sanctuary"><a href="../episodes/2026-07-18" class="internal internal alias" data-slug="episodes/2026-07-18">E22: The Sanctuary</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e22-the-sanctuary" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party fights for survival against teleporting six-armed Raptures in the shadow realm of Hrodan.</p><div class="episode-card-footer"><a href="../episodes/2026-07-18" class="episode-card-cta internal" data-slug="episodes/2026-07-18">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e21: taken into the dark / house of glass" data-date="2026-07-18"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-07-18" data-slug="episodes/2026-07-18"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/XO4XDLEYoZo/mqdefault.jpg" alt="E21: Taken into the Dark" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">1h 18m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-07-18">Sat, Jul 18, 2026</time></div><h3 class="episode-card-title" id="e21-taken-into-the-dark"><a href="../episodes/2026-07-18" class="internal internal alias" data-slug="episodes/2026-07-18">E21: Taken into the Dark</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e21-taken-into-the-dark" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party fights for survival against teleporting six-armed Raptures in the shadow realm of Hrodan.</p><div class="episode-card-footer"><a href="../episodes/2026-07-18" class="episode-card-cta internal" data-slug="episodes/2026-07-18">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e20: secrets laid bare / house of glass" data-date="2026-07-17"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-07-17-RFuC1CJ7860" data-slug="episodes/2026-07-17-RFuC1CJ7860"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/RFuC1CJ7860/mqdefault.jpg" alt="E20: Secrets Laid Bare" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">1h 37m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-07-17">Fri, Jul 17, 2026</time></div><h3 class="episode-card-title" id="e20-secrets-laid-bare"><a href="../episodes/2026-07-17-RFuC1CJ7860" class="internal internal alias" data-slug="episodes/2026-07-17-RFuC1CJ7860">E20: Secrets Laid Bare</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e20-secrets-laid-bare" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party reels from a psychic assault by a six-armed entity born from Tessa at the Duhalo obelisk, which lays bare each member's deepest memories — including Alvin's true nature…</p><div class="episode-card-footer"><a href="../episodes/2026-07-17-RFuC1CJ7860" class="episode-card-cta internal" data-slug="episodes/2026-07-17-RFuC1CJ7860">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e19: the monument to truth / house of glass" data-date="2026-07-17"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-07-17-RFuC1CJ7860" data-slug="episodes/2026-07-17-RFuC1CJ7860"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/Y5J_3Y75PO0/mqdefault.jpg" alt="E19: The Monument to Truth" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">3h 2m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-07-17">Fri, Jul 17, 2026</time></div><h3 class="episode-card-title" id="e19-the-monument-to-truth"><a href="../episodes/2026-07-17-RFuC1CJ7860" class="internal internal alias" data-slug="episodes/2026-07-17-RFuC1CJ7860">E19: The Monument to Truth</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e19-the-monument-to-truth" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party reels from a psychic assault by a six-armed entity born from Tessa at the Duhalo obelisk, which lays bare each member's deepest memories — including Alvin's true nature…</p><div class="episode-card-footer"><a href="../episodes/2026-07-17-RFuC1CJ7860" class="episode-card-cta internal" data-slug="episodes/2026-07-17-RFuC1CJ7860">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e18: color me….friendly / house of glass" data-date="2026-07-17"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-07-17" data-slug="episodes/2026-07-17"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/oipldlf_iqs/mqdefault.jpg" alt="E18: Color me….Friendly" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 13m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-07-17">Fri, Jul 17, 2026</time></div><h3 class="episode-card-title" id="e18-color-mefriendly"><a href="../episodes/2026-07-17" class="internal internal alias" data-slug="episodes/2026-07-17">E18: Color me….Friendly</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e18-color-mefriendly" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party battles a mutagenic troll in an abandoned dwarven memory forge, surviving a devastating black fire storm thanks to Aeress's Heartfire Pendant.</p><div class="episode-card-footer"><a href="../episodes/2026-07-17" class="episode-card-cta internal" data-slug="episodes/2026-07-17">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e17: fire for the forgotten / house of glass" data-date="2026-07-15"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-07-15-A_fwc8kpA2E" data-slug="episodes/2026-07-15-A_fwc8kpA2E"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/yhtqJRDDXrs/mqdefault.jpg" alt="E17: Fire for the Forgotten" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 35m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-07-15">Wed, Jul 15, 2026</time></div><h3 class="episode-card-title" id="e17-fire-for-the-forgotten"><a href="../episodes/2026-07-15-A_fwc8kpA2E" class="internal internal alias" data-slug="episodes/2026-07-15-A_fwc8kpA2E">E17: Fire for the Forgotten</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e17-fire-for-the-forgotten" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party arrives at Stone Tooth village and wins the elders' trust by volunteering to retrieve the stolen Fire Frost reserve from the haunted Stillmere.</p><div class="episode-card-footer"><a href="../episodes/2026-07-15-A_fwc8kpA2E" class="episode-card-cta internal" data-slug="episodes/2026-07-15-A_fwc8kpA2E">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e16: blackfire and the stillmere  / house of glass" data-date="2026-07-15"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-07-15" data-slug="episodes/2026-07-15"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/A_fwc8kpA2E/mqdefault.jpg" alt="E16: Blackfire and the Stillmere" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 43m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-07-15">Wed, Jul 15, 2026</time></div><h3 class="episode-card-title" id="e16-blackfire-and-the-stillmere"><a href="../episodes/2026-07-15" class="internal internal alias" data-slug="episodes/2026-07-15">E16: Blackfire and the Stillmere</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e16-blackfire-and-the-stillmere" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party's prank on Cereles goliaths backfires spectacularly when frost petal flowers lure an ice mantis — only for a colossal purple worm to erupt and devour it.</p><div class="episode-card-footer"><a href="../episodes/2026-07-15" class="episode-card-cta internal" data-slug="episodes/2026-07-15">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="e15: the worm and the reckless / house of glass" data-date="2026-07-15"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-07-15" data-slug="episodes/2026-07-15"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/RuAIVwSUsVk/mqdefault.jpg" alt="E15: The Worm and the Reckless" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">2h 55m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-07-15">Wed, Jul 15, 2026</time></div><h3 class="episode-card-title" id="e15-the-worm-and-the-reckless"><a href="../episodes/2026-07-15" class="internal internal alias" data-slug="episodes/2026-07-15">E15: The Worm and the Reckless</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e15-the-worm-and-the-reckless" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The party's prank on Cereles goliaths backfires spectacularly when frost petal flowers lure an ice mantis — only for a colossal purple worm to erupt and devour it.</p><div class="episode-card-footer"><a href="../episodes/2026-07-15" class="episode-card-cta internal" data-slug="episodes/2026-07-15">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+</div>
+<nav class="episodes-pagination" aria-label="Episodes pages"><span class="episodes-pagination-link episodes-pagination-prevnext is-disabled" aria-disabled="true">← Previous</span><span class="episodes-pagination-link is-current" aria-current="page" aria-label="Page 1">1</span><a class="episodes-pagination-link internal alias" href="../episodes/page-2" aria-label="Page 2" data-slug="episodes/page-2">2</a><a class="episodes-pagination-link episodes-pagination-prevnext internal alias" href="../episodes/page-2" rel="next" data-slug="episodes/page-2">Next →</a></nav>
+<p class="episodes-pagination-info">Page 1 of 2 (39 episodes)</p>
+<style>
+.episodes-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  margin: 1.1rem auto 1.6rem;
+  max-width: 34rem;
+  color: var(--gray);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-transform: uppercase;
+
+  strong {
+    color: var(--secondary);
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+
+  .episodes-stats-dot {
+    color: var(--secondary);
+    font-size: 0.7rem;
+  }
+}
+/* Real spans for the flanking rules: pseudo-element content quotes get
+   escaped by the pipeline and the declaration is dropped. */
+.episodes-stats-rule {
+  flex: 1;
+  border-top: 1px solid var(--lightgray);
+}
+.episodes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+.episode-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 12px;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    border-color 0.15s ease;
+}
+.episode-card:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--secondary) 45%, var(--lightgray));
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+.episode-card-media {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--secondary) 18%, var(--light)),
+    color-mix(in srgb, var(--tertiary) 14%, var(--light))
+  );
+  border-bottom: 1px solid var(--lightgray);
+}
+.episode-card-media-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  background: transparent;
+}
+.episode-card-media img {
+  width: 92px;
+  height: 92px;
+  border-radius: 18px;
+  object-fit: contain;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
+  transition: transform 0.15s ease;
+}
+.episode-card:hover .episode-card-media img {
+  transform: scale(1.04);
+}
+/* YouTube thumbnails (mqdefault, true 16:9) fill the media area as provided;
+   no hover zoom — that would crop the image. Icon fallback keeps the 92px rule. */
+.episode-card-media img.episode-card-thumb {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  box-shadow: none;
+  object-fit: cover;
+}
+.episode-card:hover .episode-card-media img.episode-card-thumb {
+  transform: none;
+}
+.episode-card-duration {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.72);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+.episode-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.65rem;
+  padding: 1rem 1.1rem 1.1rem;
+}
+.episode-card-date {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+.episode-card-title {
+  margin: 0;
+  font-size: 1.08rem;
+  line-height: 1.35;
+}
+.episode-card-title a,
+.episode-card-title a.internal {
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--dark);
+}
+.episode-card-title a:hover {
+  color: var(--secondary);
+}
+.episode-card-excerpt {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0;
+  color: var(--darkgray);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+.episode-card-footer {
+  margin-top: auto;
+  padding-top: 0.25rem;
+}
+.episode-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.episode-card-cta:hover {
+  color: var(--tertiary);
+}
+.episodes-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 1.5rem 0 0.5rem;
+}
+.episodes-pagination-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  box-sizing: border-box;
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid var(--lightgray);
+  background: transparent;
+  color: var(--dark);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+a.episodes-pagination-link:hover {
+  background: var(--highlight);
+  color: var(--secondary);
+  border-color: var(--lightgray);
+}
+.episodes-pagination-link.is-current {
+  background: var(--secondary);
+  color: #fff;
+  border-color: var(--secondary);
+  cursor: default;
+}
+.episodes-pagination-link.is-disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+/* Prev/Next are quiet text controls, not boxes: transparent until hovered,
+   with breathing room separating them from the numbered buttons. */
+.episodes-pagination-link.episodes-pagination-prevnext {
+  background: transparent;
+  border-color: transparent;
+  color: var(--secondary);
+  font-weight: 600;
+  padding: 0.5rem 0.9rem;
+}
+a.episodes-pagination-link.episodes-pagination-prevnext:hover {
+  background: var(--highlight);
+  border-color: transparent;
+  color: var(--secondary);
+}
+.episodes-pagination-link.episodes-pagination-prevnext.is-disabled {
+  background: transparent;
+  border-color: transparent;
+  color: var(--gray);
+  opacity: 0.55;
+}
+.episodes-pagination-prevnext:first-child {
+  margin-right: 0.35rem;
+}
+.episodes-pagination-prevnext:last-child {
+  margin-left: 0.35rem;
+}
+.episodes-pagination-ellipsis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  box-sizing: border-box;
+  color: var(--gray);
+  user-select: none;
+}
+.episodes-pagination-info {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--gray);
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 1000px) {
+  .episodes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .episodes-grid {
+    grid-template-columns: 1fr;
+  }
+  .episode-card-media {
+    aspect-ratio: 16 / 7;
+  }
+}
+</style></article></div><hr/><div class="page-footer"></div></div><a class="binlore-ribbon" href="https://binlore.wiki/" target="_blank" rel="noopener noreferrer">Made with Binlore</a><footer class><ul class="footer-links"><li><a href="../privacy"><span>Privacy</span></a></li></ul><p class="footer-disclaimer"><strong>Disclaimer:</strong> Unofficial, non-commercial fan documentation. Not affiliated with, endorsed by, or sponsored by Den of Dice, its cast, or Wizards of the Coast. Names, trademarks, and media belong to their owners and appear here under fair use (17 U.S.C. § 107). <a href="../disclaimer">Read full disclaimer</a>.</p></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}container;content;isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script type="application/javascript" data-persist="true">
+document.addEventListener("nav", () => {
+  const host = window.location.hostname
+  document.querySelectorAll("iframe[data-twitch-video]").forEach((frame) => {
+    const id = frame.getAttribute("data-twitch-video")
+    if (!id) return
+    const src = "https://player.twitch.tv/?video=" + encodeURIComponent(id) + "&parent=" + encodeURIComponent(host) + "&autoplay=false"
+    if (frame.getAttribute("src") !== src) frame.setAttribute("src", src)
+  })
+})
+
+// Rundown/highlight timestamps: seek the embedded YouTube player in-page
+// instead of navigating to YouTube. Falls back to reloading the embed at
+// ?start= when the player has not signalled ready (lazy load, no JS API).
+// Ready means the player itself posted onReady — the iframe load event
+// fires before the YouTube API inside it can accept seek commands, and
+// commands sent in that window are silently dropped.
+const seekReady = new WeakSet()
+function markSeekReady(frame) { seekReady.add(frame) }
+window.addEventListener("message", (event) => {
+  if (!event.data || typeof event.data !== "string" || event.data.indexOf("onReady") === -1) return
+  document.querySelectorAll(".episode-embed-frame").forEach((frame) => {
+    if (frame.contentWindow === event.source) markSeekReady(frame)
+  })
+})
+function formatTwitchTime(total) {
+  const h = Math.floor(total / 3600)
+  const m = Math.floor((total % 3600) / 60)
+  const s = total % 60
+  return (h ? h + "h" : "") + (m ? m + "m" : "") + s + "s"
+}
+const pendingSeeks = new WeakMap()
+function sendSeekTo(frame, seconds) {
+  const win = frame.contentWindow
+  if (!win) return false
+  try {
+    const origin = new URL(frame.src).origin
+    win.postMessage(
+      JSON.stringify({ event: "command", func: "seekTo", args: [seconds, true] }),
+      origin,
+    )
+    return true
+  } catch (err) {
+    return false
+  }
+}
+// Far seeks are silently dropped until the player is actually playing
+// (a paused or just-started player ignores seekTo even though playVideo
+// applies, and even on retries). So: track playerState from infoDelivery
+// messages (1 = playing). While playing, postMessage seeks work instantly
+// (with a pending-seek retry on each infoDelivery until the reported
+// currentTime nears the target). While paused/not ready, the click handler
+// reloads the embed at ?start= instead, which always lands.
+const playerStates = new WeakMap()
+window.addEventListener("message", (event) => {
+  if (!event.data || typeof event.data !== "string" || event.data.indexOf("infoDelivery") === -1)
+    return
+  let info
+  try {
+    info = JSON.parse(event.data)?.info
+  } catch (err) {
+    return
+  }
+  if (!info) return
+  const currentTime = info.currentTime
+  document.querySelectorAll(".episode-embed-frame").forEach((frame) => {
+    if (frame.contentWindow !== event.source) return
+    if (typeof info.playerState === "number") playerStates.set(frame, info.playerState)
+    if (typeof currentTime !== "number") return
+    const pending = pendingSeeks.get(frame)
+    if (!pending) return
+    if (Math.abs(currentTime - pending.seconds) <= 5) {
+      pendingSeeks.delete(frame)
+      return
+    }
+    if (pending.tries > 0) {
+      pending.tries -= 1
+      sendSeekTo(frame, pending.seconds)
+    } else {
+      pendingSeeks.delete(frame)
+    }
+  })
+})
+function seekYoutube(frame, seconds) {
+  const win = frame.contentWindow
+  if (!win) return false
+  try {
+    const origin = new URL(frame.src).origin
+    sendSeekTo(frame, seconds)
+    win.postMessage(JSON.stringify({ event: "command", func: "playVideo", args: [] }), origin)
+    const pending = { seconds, tries: 24 }
+    pendingSeeks.set(frame, pending)
+    setTimeout(() => {
+      if (pendingSeeks.get(frame) === pending) pendingSeeks.delete(frame)
+    }, 15000)
+    return true
+  } catch (err) {
+    return false
+  }
+}
+document.addEventListener("click", (event) => {
+  const target = event.target
+  const link = target && target.closest ? target.closest("a[data-episode-seek]") : null
+  if (!link) return
+  const seconds = parseInt(link.getAttribute("data-episode-seek") || "", 10)
+  if (isNaN(seconds)) return
+  const twitchId = link.getAttribute("data-twitch-video")
+  if (twitchId) {
+    const tframe =
+      document.querySelector('iframe[data-twitch-video="' + twitchId + '"]') ||
+      document.querySelector("iframe[data-twitch-video]")
+    if (!tframe) return
+    event.preventDefault()
+    tframe.scrollIntoView({ behavior: "smooth", block: "center" })
+    try {
+      const base =
+        tframe.src ||
+        "https://player.twitch.tv/?video=" +
+          encodeURIComponent(twitchId) +
+          "&parent=" +
+          encodeURIComponent(window.location.hostname)
+      const url = new URL(base, window.location.href)
+      url.searchParams.set("t", formatTwitchTime(seconds))
+      url.searchParams.set("autoplay", "true")
+      tframe.src = url.toString()
+    } catch (err) {
+      window.open(link.href, "_blank")
+    }
+    return
+  }
+  const videoId = link.getAttribute("data-video-id")
+  if (!videoId) return
+  let frame = null
+  document.querySelectorAll(".episode-embed-frame").forEach((candidate) => {
+    if (!frame && candidate.getAttribute("data-video-id") === videoId) frame = candidate
+  })
+  if (!frame) frame = document.querySelector(".episode-embed-frame")
+  if (!frame) return
+  event.preventDefault()
+  frame.scrollIntoView({ behavior: "smooth", block: "center" })
+  const canSeek =
+    seekReady.has(frame) &&
+    frame.src.indexOf("enablejsapi=1") !== -1 &&
+    playerStates.get(frame) === 1
+  if (canSeek && seekYoutube(frame, seconds)) return
+  seekReady.delete(frame)
+  pendingSeeks.delete(frame)
+  playerStates.delete(frame)
+  try {
+    const url = new URL(frame.src)
+    url.searchParams.set("start", String(seconds))
+    url.searchParams.set("autoplay", "1")
+    url.searchParams.set("enablejsapi", "1")
+    frame.src = url.toString()
+  } catch (err) {
+    window.open(link.href, "_blank")
+  }
+})
+</script><script src="../postscript.js" type="module" data-persist="true"></script></html>

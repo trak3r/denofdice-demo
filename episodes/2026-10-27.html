@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>E35: No Sanctuary · Campaign Wiki</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Source Sans 3:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;text=Den%20of%20Dice%20Fan%20Wiki%20Demo&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Den of Dice Fan Wiki Demo"/><meta property="og:title" content="E35: No Sanctuary · Campaign Wiki"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="E35: No Sanctuary · Campaign Wiki"/><meta name="twitter:description" content="The party's rest at an abandoned orphanage is shattered when Alvin's silent agents kidnap Tessa from her bed."/><meta property="og:description" content="The party's rest at an abandoned orphanage is shattered when Alvin's silent agents kidnap Tessa from her bed."/><meta property="og:image:alt" content="The party's rest at an abandoned orphanage is shattered when Alvin's silent agents kidnap Tessa from her bed."/><meta property="og:image" content="https://denofdice.binlore.wiki/static/og-image.png"/><meta property="og:image:url" content="https://denofdice.binlore.wiki/static/og-image.png"/><meta name="twitter:image" content="https://denofdice.binlore.wiki/static/og-image.png"/><meta property="og:image:type" content="image/png"/><link rel="canonical" href="https://denofdice.binlore.wiki/episodes/2026-10-27"/><meta property="twitter:domain" content="denofdice.binlore.wiki"/><meta property="og:url" content="https://denofdice.binlore.wiki/episodes/2026-10-27"/><meta property="twitter:url" content="https://denofdice.binlore.wiki/episodes/2026-10-27"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="The party's rest at an abandoned orphanage is shattered when Alvin's silent agents kidnap Tessa from her bed."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIm1lcm1haWQuaW5saW5lLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUdGO0VBQ0U7OztBQUtGO0VBQ0U7RUFDQTs7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFOztBQUlGO0VBQ0U7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmV4cGFuZC1idXR0b24ge1xuICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsb2F0OiByaWdodDtcbiAgcGFkZGluZzogMC40cmVtO1xuICBtYXJnaW46IDAuM3JlbTtcbiAgcmlnaHQ6IDA7IC8vIE5PVEU6IHJpZ2h0IHdpbGwgYmUgc2V0IGluIG1lcm1haWQuaW5saW5lLnRzXG4gIGNvbG9yOiB2YXIoLS1ncmF5KTtcbiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICBib3JkZXI6IDFweCBzb2xpZDtcbiAgYm9yZGVyLXJhZGl1czogNXB4O1xuICBvcGFjaXR5OiAwO1xuICB0cmFuc2l0aW9uOiAwLjJzO1xuXG4gICYgPiBzdmcge1xuICAgIGZpbGw6IHZhcigtLWxpZ2h0KTtcbiAgICBmaWx0ZXI6IGNvbnRyYXN0KDAuMyk7XG4gIH1cblxuICAmOmhvdmVyIHtcbiAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgYm9yZGVyLWNvbG9yOiB2YXIoLS1zZWNvbmRhcnkpO1xuICB9XG5cbiAgJjpmb2N1cyB7XG4gICAgb3V0bGluZTogMDtcbiAgfVxufVxuXG5wcmUge1xuICAmOmhvdmVyID4gLmV4cGFuZC1idXR0b24ge1xuICAgIG9wYWNpdHk6IDE7XG4gICAgdHJhbnNpdGlvbjogMC4ycztcbiAgfVxufVxuXG4jbWVybWFpZC1jb250YWluZXIge1xuICBwb3NpdGlvbjogZml4ZWQ7XG4gIGNvbnRhaW46IGxheW91dDtcbiAgei1pbmRleDogOTk5O1xuICBsZWZ0OiAwO1xuICB0b3A6IDA7XG4gIHdpZHRoOiAxMDB2dztcbiAgaGVpZ2h0OiAxMDB2aDtcbiAgb3ZlcmZsb3c6IGhpZGRlbjtcbiAgZGlzcGxheTogbm9uZTtcbiAgYmFja2Ryb3AtZmlsdGVyOiBibHVyKDRweCk7XG4gIGJhY2tncm91bmQ6IHJnYmEoMCwgMCwgMCwgMC41KTtcblxuICAmLmFjdGl2ZSB7XG4gICAgZGlzcGxheTogaW5saW5lLWJsb2NrO1xuICB9XG5cbiAgJiA+ICNtZXJtYWlkLXNwYWNlIHtcbiAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgICBib3JkZXItcmFkaXVzOiA1cHg7XG4gICAgcG9zaXRpb246IGZpeGVkO1xuICAgIHRvcDogNTAlO1xuICAgIGxlZnQ6IDUwJTtcbiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAtNTAlKTtcbiAgICBoZWlnaHQ6IDgwdmg7XG4gICAgd2lkdGg6IDgwdnc7XG4gICAgb3ZlcmZsb3c6IGhpZGRlbjtcblxuICAgICYgPiAubWVybWFpZC1jb250ZW50IHtcbiAgICAgIHBvc2l0aW9uOiByZWxhdGl2ZTtcbiAgICAgIHRyYW5zZm9ybS1vcmlnaW46IDAgMDtcbiAgICAgIHRyYW5zaXRpb246IHRyYW5zZm9ybSAwLjFzIGVhc2U7XG4gICAgICBvdmVyZmxvdzogdmlzaWJsZTtcbiAgICAgIG1pbi1oZWlnaHQ6IDIwMHB4O1xuICAgICAgbWluLXdpZHRoOiAyMDBweDtcblxuICAgICAgcHJlIHtcbiAgICAgICAgbWFyZ2luOiAwO1xuICAgICAgICBib3JkZXI6IG5vbmU7XG4gICAgICB9XG5cbiAgICAgIHN2ZyB7XG4gICAgICAgIG1heC13aWR0aDogbm9uZTtcbiAgICAgICAgaGVpZ2h0OiBhdXRvO1xuICAgICAgfVxuICAgIH1cblxuICAgICYgPiAubWVybWFpZC1jb250cm9scyB7XG4gICAgICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gICAgICBib3R0b206IDIwcHg7XG4gICAgICByaWdodDogMjBweDtcbiAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICBnYXA6IDhweDtcbiAgICAgIHBhZGRpbmc6IDhweDtcbiAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICBib3JkZXItcmFkaXVzOiA2cHg7XG4gICAgICBib3gtc2hhZG93OiAwIDJweCA0cHggcmdiYSgwLCAwLCAwLCAwLjEpO1xuICAgICAgei1pbmRleDogMjtcblxuICAgICAgLm1lcm1haWQtY29udHJvbC1idXR0b24ge1xuICAgICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgICBhbGlnbi1pdGVtczogY2VudGVyO1xuICAgICAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjtcbiAgICAgICAgd2lkdGg6IDMycHg7XG4gICAgICAgIGhlaWdodDogMzJweDtcbiAgICAgICAgcGFkZGluZzogMDtcbiAgICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgICBjb2xvcjogdmFyKC0tZGFyayk7XG4gICAgICAgIGJvcmRlci1yYWRpdXM6IDRweDtcbiAgICAgICAgY3Vyc29yOiBwb2ludGVyO1xuICAgICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICAgIGZvbnQtZmFtaWx5OiB2YXIoLS1ib2R5Rm9udCk7XG4gICAgICAgIHRyYW5zaXRpb246IGFsbCAwLjJzIGVhc2U7XG5cbiAgICAgICAgJjpob3ZlciB7XG4gICAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgfVxuXG4gICAgICAgICY6YWN0aXZlIHtcbiAgICAgICAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMXB4KTtcbiAgICAgICAgfVxuXG4gICAgICAgIC8vIFN0eWxlIHRoZSByZXNldCBidXR0b24gZGlmZmVyZW50bHlcbiAgICAgICAgJjpudGgtY2hpbGQoMikge1xuICAgICAgICAgIHdpZHRoOiBhdXRvO1xuICAgICAgICAgIHBhZGRpbmc6IDAgMTJweDtcbiAgICAgICAgICBmb250LXNpemU6IDE0cHg7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9XG4gIH1cbn1cbiJdfQ== */</style><script src="../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://denofdice.binlore.wiki/index.xml"/><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TVEpisode","name":"E35: No Sanctuary","datePublished":"2026-10-27","description":"The party's rest at an abandoned orphanage is shattered when Alvin's silent agents kidnap Tessa from her bed.","url":"https://denofdice.binlore.wiki/episodes/2026-10-27"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://denofdice.binlore.wiki/"},{"@type":"ListItem","position":2,"name":"Episodes","item":"https://denofdice.binlore.wiki/episodes"},{"@type":"ListItem","position":3,"name":"E35: No Sanctuary","item":"https://denofdice.binlore.wiki/episodes/2026-10-27"}]}]}</script></head><body data-slug="episodes/2026-10-27"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Den of Dice <span class="page-title-kind">Fan Wiki Demo</span></a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>{let rootSegment=__name(node=>{let slug=node.slug??\&quot;\&quot;;return!slug.includes(\&quot;/\&quot;)||slug===`${node.slugSegment}/index`?node.slugSegment:\&quot;\&quot;},\&quot;rootSegment\&quot;),segmentA=rootSegment(a),segmentB=rootSegment(b);if(segmentA&amp;&amp;segmentB){let ea=segmentA===\&quot;episodes\&quot;?0:1,eb=segmentB===\&quot;episodes\&quot;?0:1;return ea!==eb?ea-eb:a.isFolder!==b.isFolder?a.isFolder?-1:1:a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;})}if(!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder){let isEpisodeA=!!(a.slug&amp;&amp;a.slug.startsWith(\&quot;episodes/\&quot;)),isEpisodeB=!!(b.slug&amp;&amp;b.slug.startsWith(\&quot;episodes/\&quot;));if(isEpisodeA&amp;&amp;isEpisodeB){let episodeDate=__name(node=>{let date=\&quot;\&quot;;node.data&amp;&amp;node.data.date&amp;&amp;(date=typeof node.data.date==\&quot;string\&quot;?node.data.date:node.data.date.toISOString?.()??String(node.data.date));let match=node.slug?.match(/\\b\\d{4}-\\d{2}-\\d{2}\\b/)||node.displayName?.match(/\\b\\d{4}-\\d{2}-\\d{2}\\b/)||node.data?.filePath?.match(/\\b\\d{4}-\\d{2}-\\d{2}\\b/);return match?match[0]:date},\&quot;episodeDate\&quot;),dateA=episodeDate(a),dateB=episodeDate(b);if(dateA&amp;&amp;dateB&amp;&amp;dateA!==dateB)return dateB.localeCompare(dateA)}return a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;})}return!a.isFolder&amp;&amp;b.isFolder?1:-1}&quot;,&quot;filterFn&quot;:&quot;node=>!(/^page-\\d+$/.test(node.slugSegment)&amp;&amp;(node.slug??\&quot;\&quot;).startsWith(\&quot;episodes/\&quot;))&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-59"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-59" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-4"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../episodes/">Episodes</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>E35: No Sanctuary</a></div></nav><div class="share-buttons"><span class="share-label">Share</span><a class="share-button share-x" href="https://twitter.com/intent/tweet?text=E35%3A%20No%20Sanctuary&amp;url=https%3A%2F%2Fdenofdice.binlore.wiki%2Fepisodes%2F2026-10-27" target="_blank" rel="noopener noreferrer" aria-label="Share on X" title="Share on X"><svg class="share-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg></a><a class="share-button share-facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdenofdice.binlore.wiki%2Fepisodes%2F2026-10-27" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook" title="Share on Facebook"><svg class="share-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg></a></div></div></div><article class="popover-hint episode-page"><p class="episode-date">Tuesday, October 27, 2026</p><h1 id="e35-no-sanctuary--house-of-glass">E35: No Sanctuary<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e35-no-sanctuary--house-of-glass" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<figure class="episode-embed"><iframe class="episode-embed-frame" data-video-id="bvlifyac-1Y" src="https://www.youtube-nocookie.com/embed/bvlifyac-1Y?enablejsapi=1" title="E35: No Sanctuary" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></figure>
+<h2 id="overview">Overview<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#overview" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The party’s rest at an abandoned orphanage is shattered when <a href="../subjects/alvin" class="internal alias" data-slug="subjects/alvin">Alvin</a>’s silent agents kidnap Tessa from her bed. Juke fights them off on the roof, tracking them to the <a href="../locations/archive-of-the-eternal-quill" class="internal alias" data-slug="locations/archive-of-the-eternal-quill">Archive of the Eternal Quill</a>. While the party resupplies, Reeko detours to artificer <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum Kilnare</a>, discovering both his construct K-19 and Reeko’s sword Esperanza have had their minds erased by the same unknown force. Reunited, the party infiltrates the library disguised as <a href="../subjects/alvin" class="internal alias" data-slug="subjects/alvin">Alvin</a>’s agents, bluffing past a guard and a librarian to reach a secret passage — only to trigger a 15-foot armored construct that declares them intruders and initiates lockdown.</p>
+<h2 id="segment-rundown">Segment rundown<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#segment-rundown" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table class="segment-rundown"><thead><tr><th>Start</th><th>Duration</th><th>Segment</th><th>Notes</th></tr></thead><tbody><tr><td><a class="episode-timestamp" href="https://www.youtube.com/watch?v=bvlifyac-1Y&amp;t=0s" title="Jump to 0:00 in the video" data-episode-seek="0" data-video-id="bvlifyac-1Y"><span class="episode-ts-part episode-ts-min">0</span>:<span class="episode-ts-part episode-ts-sec">00</span></a></td><td>4m</td><td>Cold Open &amp; Recap</td><td>Teaser highlights; out-of-character announcements note Trees (Dug) absent for wedding; recap of previous session’s failed library infiltration, Juke’s introduction, and party resting at abandoned orphanage.</td></tr><tr><td><a class="episode-timestamp" href="https://www.youtube.com/watch?v=bvlifyac-1Y&amp;t=277s" title="Jump to 4:37 in the video" data-episode-seek="277" data-video-id="bvlifyac-1Y"><span class="episode-ts-part episode-ts-min">4</span>:<span class="episode-ts-part episode-ts-sec">37</span></a></td><td>18m</td><td>Juke’s Watch &amp; Rooftop Ambush</td><td>Juke keeps watch on orphanage roof; silent attacker grapples him, suppresses verbal components; Juke breaks free, flies, shoots attacker on roof (crit 24 dmg) and one carrying Tessa (ensnaring strike); three attackers return fire (16 piercing, two Con saves succeed); Juke pursues, slowed by poison, kills ensnared foe, shoots at fleeing kidnappers; Tessa carried down alleyway; Juke takes more damage, shakes off poison, flies back and fires arrow through window to wake party.</td></tr><tr><td><a class="episode-timestamp" href="https://www.youtube.com/watch?v=bvlifyac-1Y&amp;t=1358s" title="Jump to 22:38 in the video" data-episode-seek="1358" data-video-id="bvlifyac-1Y"><span class="episode-ts-part episode-ts-min">22</span>:<span class="episode-ts-part episode-ts-sec">38</span></a></td><td>19m</td><td>Party Wakes &amp; Discovers Kidnapping</td><td>Party roused by arrow; Juke explains Tessa taken; Ryan finds Tessa’s room empty, window open; Reeko wakes hungover; Ryan examines corpse — black-clad older woman in <a href="../subjects/alvin" class="internal alias" data-slug="subjects/alvin">Alvin</a>’s armor, neck broken; finds scroll of crossed-out romance-novel titles; party realizes <a href="../subjects/alvin" class="internal alias" data-slug="subjects/alvin">Alvin</a>’s agents took Tessa.</td></tr><tr><td><a class="episode-timestamp" href="https://www.youtube.com/watch?v=bvlifyac-1Y&amp;t=2555s" title="Jump to 42:35 in the video" data-episode-seek="2555" data-video-id="bvlifyac-1Y"><span class="episode-ts-part episode-ts-min">42</span>:<span class="episode-ts-part episode-ts-sec">35</span></a></td><td>16m</td><td>Planning, Resupply &amp; Reeko’s Solo Mission</td><td>Aeress flares purple flames (Thaumaturgy); Juke marks blood trail; Aeress needs 300 gp diamond (used on <a href="../subjects/night-warden" class="internal alias" data-slug="subjects/night-warden">Night Warden</a>); party buys 5 healing potions (50 gp each) and two diamonds; Reeko leaves on goat to find artificer <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum Kilnare</a> to restore Esperanza.</td></tr><tr><td><a class="episode-timestamp" href="https://www.youtube.com/watch?v=bvlifyac-1Y&amp;t=3562s" title="Jump to 59:22 in the video" data-episode-seek="3562" data-video-id="bvlifyac-1Y"><span class="episode-ts-part episode-ts-min">59</span>:<span class="episode-ts-part episode-ts-sec">22</span></a></td><td>16m</td><td>Reeko &amp; <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum</a>: Two Broken Constructs</td><td>Reeko reaches <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum</a>’s manor; <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum</a> shows dormant construct (K-19) — mind/soul erased, not merely broken; <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum</a> admits he cannot fix Esperanza either: something ‘took it away’; <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum</a> joins party.</td></tr><tr><td><a class="episode-timestamp" href="https://www.youtube.com/watch?v=bvlifyac-1Y&amp;t=4555s" title="Jump to 1:15:55 in the video" data-episode-seek="4555" data-video-id="bvlifyac-1Y"><span class="episode-ts-part episode-ts-hr">1</span>:<span class="episode-ts-part episode-ts-min">15</span>:<span class="episode-ts-part episode-ts-sec">55</span></a></td><td>19m</td><td>Regroup &amp; Dredge Awakened</td><td>Party regroups with <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum</a>; Ryan uses firbolg? (item) to unlock Dredge (skull in Tessa’s bag) — Dredge erupts in flames, arrogant, charms Small and Reeko (failed Wis saves); Dredge agrees to help rescue Tessa; <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum</a> arrives dramatically.</td></tr><tr><td><a class="episode-timestamp" href="https://www.youtube.com/watch?v=bvlifyac-1Y&amp;t=5741s" title="Jump to 1:35:41 in the video" data-episode-seek="5741" data-video-id="bvlifyac-1Y"><span class="episode-ts-part episode-ts-hr">1</span>:<span class="episode-ts-part episode-ts-min">35</span>:<span class="episode-ts-part episode-ts-sec">41</span></a></td><td>18m</td><td>Infiltration Plan &amp; Disguises</td><td>Aeress identifies minor curse (smitten by Dredge); plan: Ryan, Aeress, Juke wear captured <a href="../subjects/alvin" class="internal alias" data-slug="subjects/alvin">Alvin</a>-agent uniforms; Reeko casts Invisibility on Small; <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum</a>, Reeko, Small follow; party approaches <a href="../locations/archive-of-the-eternal-quill" class="internal alias" data-slug="locations/archive-of-the-eternal-quill">Archive of the Eternal Quill</a>.</td></tr><tr><td><a class="episode-timestamp" href="https://www.youtube.com/watch?v=bvlifyac-1Y&amp;t=6866s" title="Jump to 1:54:26 in the video" data-episode-seek="6866" data-video-id="bvlifyac-1Y"><span class="episode-ts-part episode-ts-hr">1</span>:<span class="episode-ts-part episode-ts-min">54</span>:<span class="episode-ts-part episode-ts-sec">26</span></a></td><td>44m</td><td>Library Infiltration &amp; Construct Awakens</td><td>Reeko (as <a href="../subjects/alvin" class="internal alias" data-slug="subjects/alvin">Alvin</a>) bluffs guard Martin at door, shoots binding arrow (immobilized); party stages drug scene; Ryan scouts — 3–6 librarian-clad figures; Reeko leads Aeress &amp; <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum</a> deeper, persuades librarian Susie with glitter dust; Susie reveals secret bookcase passage, panics, alerts others; party rushes passage; trap door opens, 15-ft armored construct (halberd) rises — ‘Intruders alert. Evacuate now or be erased.’ Initiative rolled.</td></tr></tbody></table></div>
+<h2 id="adventurers">Adventurers<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#adventurers" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><a href="../characters/max" class="internal alias" data-slug="characters/max">Max</a> — Dungeon Master; narrates ambush, runs NPCs and construct encounter.</li>
+<li><a href="../characters/smole" class="internal alias" data-slug="characters/smole">Smole</a> — Follows blood trail, loots corpses, buys healing potions, charmed by Dredge, invisible during infiltration.</li>
+<li><a href="../characters/reeko" class="internal alias" data-slug="characters/reeko">Reeko</a> — Wakes hungover, investigates corpses, solo mission to <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum Kilnare</a>, returns disguised as <a href="../subjects/alvin" class="internal alias" data-slug="subjects/alvin">Alvin</a> to bluff library guard.</li>
+<li><a href="../characters/ryan" class="internal alias" data-slug="characters/ryan">Ryan</a> — Discovers Tessa missing, examines bodies, finds romance-novel scroll, unlocks Dredge, stealth-scouts library stacks.</li>
+<li><a href="../characters/aeress" class="internal alias" data-slug="characters/aeress">Aeress</a> — Flares Thaumaturgy flames, needs diamond for spell, disguises in agent uniform, assists Reeko’s persuasion.</li>
+<li><a href="../characters/juke" class="internal alias" data-slug="characters/juke">Juke</a> — New party member; ambushed on roof, fights off kidnappers, pursues Tessa’s captors, signals party with arrow.</li>
+<li><a href="../characters/dug" class="internal alias" data-slug="characters/dug">Dug</a> — Absent (player Trees at wedding); not present this session.</li>
+<li><a href="../characters/tessa" class="internal alias" data-slug="characters/tessa">Tessa</a> — Kidnapped by <a href="../subjects/alvin" class="internal alias" data-slug="subjects/alvin">Alvin</a>’s agents while party slept; carried off bound; not present.</li>
+</ul>
+<h2 id="storyline-updates">Storyline updates<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#storyline-updates" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong><a href="../storylines/alvin-and-the-archive" class="internal alias" data-slug="storylines/alvin-and-the-archive">Alvin and the Archive</a></strong>: <a href="../subjects/alvin" class="internal alias" data-slug="subjects/alvin">Alvin</a>’s agents infiltrate orphanage, kidnap Tessa; party identifies agents’ armor and romance-novel code scroll; Reeko impersonates <a href="../subjects/alvin" class="internal alias" data-slug="subjects/alvin">Alvin</a> to enter <a href="../locations/archive-of-the-eternal-quill" class="internal alias" data-slug="locations/archive-of-the-eternal-quill">Archive of the Eternal Quill</a>.</li>
+<li><strong><a href="../storylines/alvin-and-the-archive" class="internal alias" data-slug="storylines/alvin-and-the-archive">Alvin and the Archive</a></strong>: Tessa abducted from orphanage; party tracks blood trail to library, stages infiltration to reach secret underground passage where she is likely held.</li>
+<li><strong>Esperanza &amp; <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum</a>’s Construct</strong>: Reeko seeks <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum Kilnare</a> to restore Esperanza; <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum</a>’s own construct (K-19) has had its mind erased by same unknown force; <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum</a> joins party, unable to fix either construct.</li>
+</ul>
+<h2 id="lore-notes">Lore notes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#lore-notes" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>[<a class="episode-timestamp" href="https://www.youtube.com/watch?v=bvlifyac-1Y&amp;t=530s" title="Jump to 8:50 in the video" data-episode-seek="530" data-video-id="bvlifyac-1Y">8:50</a>]</strong> <a href="../subjects/alvin" class="internal alias" data-slug="subjects/alvin">Alvin</a>’s agents wear black light armor, masks, hoods; use silence effects to suppress verbal components; carry grapples, glass cutters, daggers, longbows.</li>
+<li><strong>[<a class="episode-timestamp" href="https://www.youtube.com/watch?v=bvlifyac-1Y&amp;t=2855s" title="Jump to 47:35 in the video" data-episode-seek="2855" data-video-id="bvlifyac-1Y">47:35</a>]</strong> Agents carry scroll listing crossed-out romance-novel titles (e.g., ‘Whisper of the Wind’, ‘Serpent of the Wings of Night’, ‘The Ridge Kingdom’) — likely code or delivery list.</li>
+<li><strong>[<a class="episode-timestamp" href="https://www.youtube.com/watch?v=bvlifyac-1Y&amp;t=4930s" title="Jump to 1:22:10 in the video" data-episode-seek="4930" data-video-id="bvlifyac-1Y">1:22:10</a>]</strong> Dredge (skull construct) awakened via firbolg? item; erupts in flame, exerts charm (Wis save) on those in presence; considers party ‘minions’ but agrees to rescue Tessa for own purposes.</li>
+<li><strong>[<a class="episode-timestamp" href="https://www.youtube.com/watch?v=bvlifyac-1Y&amp;t=4195s" title="Jump to 1:09:55 in the video" data-episode-seek="4195" data-video-id="bvlifyac-1Y">1:09:55</a>]</strong> <a href="../subjects/braum" class="internal alias" data-slug="subjects/braum">Braum Kilnare</a>’s construct K-19 (15-ft armored figure) had its mind/soul ‘scooped out and taken away’ — not broken, erased; same fate may have befallen Esperanza.</li>
+<li><strong>[<a class="episode-timestamp" href="https://www.youtube.com/watch?v=bvlifyac-1Y&amp;t=9474s" title="Jump to 2:37:54 in the video" data-episode-seek="9474" data-video-id="bvlifyac-1Y">2:37:54</a>]</strong> <a href="../locations/archive-of-the-eternal-quill" class="internal alias" data-slug="locations/archive-of-the-eternal-quill">Archive of the Eternal Quill</a> (underground library) has secret bookcase passage leading to deep tunnel; guarded by 15-ft tall armored construct with halberd that triggers lockdown on intrusion.</li>
+</ul></article><hr/><div class="page-footer"><div class="also-on-links"><span class="also-on-label">Follow on</span><ul class="also-on-list"><li><a href="https://www.youtube.com/@DenofDice" class="also-on-button platform-youtube" aria-label="YouTube" title="YouTube" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg><span class="also-on-button-label">YouTube</span></a></li><li><a href="https://podcasts.apple.com/us/podcast/id1818273281?mt=2&amp;ls=1" class="also-on-button platform-apple-podcasts" aria-label="Apple Podcasts" title="Apple Podcasts" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10.5" r="2.1" fill="currentColor"></circle><path d="M12 13.7c-1.4 0-2.3 1-2.2 2.4l.6 5.1c.1.9.7 1.5 1.6 1.5s1.5-.6 1.6-1.5l.6-5.1c.1-1.4-.8-2.4-2.2-2.4z" fill="currentColor"></path><path d="M8.11 14.39a5.5 5.5 0 1 1 7.78 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path><path d="M5.49 17.01a9.2 9.2 0 1 1 13.02 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg><span class="also-on-button-label">Apple Podcasts</span></a></li></ul></div></div></div><a class="binlore-ribbon" href="https://binlore.wiki/" target="_blank" rel="noopener noreferrer">Made with Binlore</a><footer class><ul class="footer-links"><li><a href="../privacy"><span>Privacy</span></a></li></ul><p class="footer-disclaimer"><strong>Disclaimer:</strong> Unofficial, non-commercial fan documentation. Not affiliated with, endorsed by, or sponsored by Den of Dice, its cast, or Wizards of the Coast. Names, trademarks, and media belong to their owners and appear here under fair use (17 U.S.C. § 107). <a href="../disclaimer">Read full disclaimer</a>.</p></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}container;content;isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script type="application/javascript" data-persist="true">
+document.addEventListener("nav", () => {
+  const host = window.location.hostname
+  document.querySelectorAll("iframe[data-twitch-video]").forEach((frame) => {
+    const id = frame.getAttribute("data-twitch-video")
+    if (!id) return
+    const src = "https://player.twitch.tv/?video=" + encodeURIComponent(id) + "&parent=" + encodeURIComponent(host) + "&autoplay=false"
+    if (frame.getAttribute("src") !== src) frame.setAttribute("src", src)
+  })
+})
+
+// Rundown/highlight timestamps: seek the embedded YouTube player in-page
+// instead of navigating to YouTube. Falls back to reloading the embed at
+// ?start= when the player has not signalled ready (lazy load, no JS API).
+// Ready means the player itself posted onReady — the iframe load event
+// fires before the YouTube API inside it can accept seek commands, and
+// commands sent in that window are silently dropped.
+const seekReady = new WeakSet()
+function markSeekReady(frame) { seekReady.add(frame) }
+window.addEventListener("message", (event) => {
+  if (!event.data || typeof event.data !== "string" || event.data.indexOf("onReady") === -1) return
+  document.querySelectorAll(".episode-embed-frame").forEach((frame) => {
+    if (frame.contentWindow === event.source) markSeekReady(frame)
+  })
+})
+function formatTwitchTime(total) {
+  const h = Math.floor(total / 3600)
+  const m = Math.floor((total % 3600) / 60)
+  const s = total % 60
+  return (h ? h + "h" : "") + (m ? m + "m" : "") + s + "s"
+}
+const pendingSeeks = new WeakMap()
+function sendSeekTo(frame, seconds) {
+  const win = frame.contentWindow
+  if (!win) return false
+  try {
+    const origin = new URL(frame.src).origin
+    win.postMessage(
+      JSON.stringify({ event: "command", func: "seekTo", args: [seconds, true] }),
+      origin,
+    )
+    return true
+  } catch (err) {
+    return false
+  }
+}
+// Far seeks are silently dropped until the player is actually playing
+// (a paused or just-started player ignores seekTo even though playVideo
+// applies, and even on retries). So: track playerState from infoDelivery
+// messages (1 = playing). While playing, postMessage seeks work instantly
+// (with a pending-seek retry on each infoDelivery until the reported
+// currentTime nears the target). While paused/not ready, the click handler
+// reloads the embed at ?start= instead, which always lands.
+const playerStates = new WeakMap()
+window.addEventListener("message", (event) => {
+  if (!event.data || typeof event.data !== "string" || event.data.indexOf("infoDelivery") === -1)
+    return
+  let info
+  try {
+    info = JSON.parse(event.data)?.info
+  } catch (err) {
+    return
+  }
+  if (!info) return
+  const currentTime = info.currentTime
+  document.querySelectorAll(".episode-embed-frame").forEach((frame) => {
+    if (frame.contentWindow !== event.source) return
+    if (typeof info.playerState === "number") playerStates.set(frame, info.playerState)
+    if (typeof currentTime !== "number") return
+    const pending = pendingSeeks.get(frame)
+    if (!pending) return
+    if (Math.abs(currentTime - pending.seconds) <= 5) {
+      pendingSeeks.delete(frame)
+      return
+    }
+    if (pending.tries > 0) {
+      pending.tries -= 1
+      sendSeekTo(frame, pending.seconds)
+    } else {
+      pendingSeeks.delete(frame)
+    }
+  })
+})
+function seekYoutube(frame, seconds) {
+  const win = frame.contentWindow
+  if (!win) return false
+  try {
+    const origin = new URL(frame.src).origin
+    sendSeekTo(frame, seconds)
+    win.postMessage(JSON.stringify({ event: "command", func: "playVideo", args: [] }), origin)
+    const pending = { seconds, tries: 24 }
+    pendingSeeks.set(frame, pending)
+    setTimeout(() => {
+      if (pendingSeeks.get(frame) === pending) pendingSeeks.delete(frame)
+    }, 15000)
+    return true
+  } catch (err) {
+    return false
+  }
+}
+document.addEventListener("click", (event) => {
+  const target = event.target
+  const link = target && target.closest ? target.closest("a[data-episode-seek]") : null
+  if (!link) return
+  const seconds = parseInt(link.getAttribute("data-episode-seek") || "", 10)
+  if (isNaN(seconds)) return
+  const twitchId = link.getAttribute("data-twitch-video")
+  if (twitchId) {
+    const tframe =
+      document.querySelector('iframe[data-twitch-video="' + twitchId + '"]') ||
+      document.querySelector("iframe[data-twitch-video]")
+    if (!tframe) return
+    event.preventDefault()
+    tframe.scrollIntoView({ behavior: "smooth", block: "center" })
+    try {
+      const base =
+        tframe.src ||
+        "https://player.twitch.tv/?video=" +
+          encodeURIComponent(twitchId) +
+          "&parent=" +
+          encodeURIComponent(window.location.hostname)
+      const url = new URL(base, window.location.href)
+      url.searchParams.set("t", formatTwitchTime(seconds))
+      url.searchParams.set("autoplay", "true")
+      tframe.src = url.toString()
+    } catch (err) {
+      window.open(link.href, "_blank")
+    }
+    return
+  }
+  const videoId = link.getAttribute("data-video-id")
+  if (!videoId) return
+  let frame = null
+  document.querySelectorAll(".episode-embed-frame").forEach((candidate) => {
+    if (!frame && candidate.getAttribute("data-video-id") === videoId) frame = candidate
+  })
+  if (!frame) frame = document.querySelector(".episode-embed-frame")
+  if (!frame) return
+  event.preventDefault()
+  frame.scrollIntoView({ behavior: "smooth", block: "center" })
+  const canSeek =
+    seekReady.has(frame) &&
+    frame.src.indexOf("enablejsapi=1") !== -1 &&
+    playerStates.get(frame) === 1
+  if (canSeek && seekYoutube(frame, seconds)) return
+  seekReady.delete(frame)
+  pendingSeeks.delete(frame)
+  playerStates.delete(frame)
+  try {
+    const url = new URL(frame.src)
+    url.searchParams.set("start", String(seconds))
+    url.searchParams.set("autoplay", "1")
+    url.searchParams.set("enablejsapi", "1")
+    frame.src = url.toString()
+  } catch (err) {
+    window.open(link.href, "_blank")
+  }
+})
+</script><script src="../postscript.js" type="module" data-persist="true"></script></html>
